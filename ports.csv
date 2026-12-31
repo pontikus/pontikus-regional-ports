@@ -1696,13 +1696,6 @@ wpi_number,name,index_name,country,latitude,longitude,time_zone
 28220,Loviisa,Loviisa,FI,60.45,26.2333,Europe/Helsinki
 28230,Kotka,Kotka,FI,60.4667,26.9667,Europe/Helsinki
 28240,Hamina,Hamina,FI,60.5667,27.2,Europe/Helsinki
-28300,Vyborg,Vyborg,RU,60.7167,28.75,Europe/Moscow
-28310,Gavan Vysotsk,Gavan Vysotsk,RU,60.6167,28.5667,Europe/Moscow
-28360,Primorsk,Primorsk,RU,60.3667,28.6333,Europe/Moscow
-28370,Sankt-Peterburg,Sankt-Peterburg,RU,59.9333,30.3,Europe/Moscow
-28390,Lomonosov,Lomonosov,RU,59.9167,29.7667,Europe/Moscow
-28400,Kronshtadt,Kronshtadt,RU,59.9833,29.7833,Europe/Moscow
-28410,Ust Luga,Ust Luga,RU,59.6667,28.3167,Europe/Moscow
 28425,Sillamae,Sillamae,EE,59.4261,27.7395,Europe/Tallinn
 28440,Kunda,Kunda,EE,59.5278,26.5472,Europe/Tallinn
 28460,Loksa,Loksa,EE,59.5834,25.6989,Europe/Tallinn
@@ -1729,8 +1722,6 @@ wpi_number,name,index_name,country,latitude,longitude,time_zone
 28640,Liepaja,Liepaja,LV,56.5167,21.0167,Europe/Riga
 28654,Butinge Oil Terminal,Butinge Oil Terminal,LT,56.0333,20.95,Europe/Vilnius
 28660,Klaipeda,Klaipeda,LT,55.7167,21.1167,Europe/Vilnius
-28680,Baltiysk,Baltiysk,RU,54.6333,19.9,Europe/Kaliningrad
-28690,Kaliningrad,Kaliningrad,RU,54.7,20.4833,Europe/Kaliningrad
 28710,Gdansk,Gdansk,PL,54.35,18.6667,Europe/Warsaw
 28715,Port Polnochny,Port Polnochny,PL,54.4,18.7167,Europe/Warsaw
 28720,Nowy Port,Nowy Port,PL,54.4167,18.6667,Europe/Warsaw
@@ -2487,18 +2478,6 @@ wpi_number,name,index_name,country,latitude,longitude,time_zone
 43950,Kyrylivka,Kyrylivka,UA,46.35,35.3667,Europe/Kyiv
 44000,Berdyansk,Berdyansk,UA,46.75,36.7833,Europe/Kyiv
 44010,Mariupol,Mariupol,UA,47.0833,37.5667,Europe/Kyiv
-44060,Taganrog,Taganrog,RU,47.2,38.95,Europe/Moscow
-44070,Rostov-Na-Donu,Rostov-Na-Donu,RU,47.1667,39.7167,Europe/Moscow
-44080,Azov,Azov,RU,47.1,39.4333,Europe/Moscow
-44090,Yeysk,Yeysk,RU,46.7333,38.2667,Europe/Moscow
-44140,Temryuk,Temryuk,RU,45.35,37.35,Europe/Moscow
-44162,Kavkaz Oil Terminal,Kavkaz Oil Terminal,RU,45.3333,36.65,Europe/Moscow
-44180,Anapa,Anapa,RU,44.8833,37.3167,Europe/Moscow
-44200,Novorossiysk,Novorossiysk,RU,44.7167,37.7833,Europe/Moscow
-44210,Gelendzhik,Gelendzhik,RU,44.55,38.0667,Europe/Moscow
-44230,Tuapse,Tuapse,RU,44.1,39.0667,Europe/Moscow
-44240,Sochi,Sochi,RU,43.5833,39.7333,Europe/Moscow
-44270,Adler,Adler,RU,43.4333,39.9333,Europe/Moscow
 44320,Sokhumi,Sokhumi,GE,42.9833,40.9833,Asia/Tbilisi
 44345,Supsa Marine Terminal,Supsa Marine Terminal,GE,42.1,41.7167,Asia/Tbilisi
 44350,Batumi,Batumi,GE,41.65,41.65,Asia/Tbilisi
@@ -2920,24 +2899,6 @@ wpi_number,name,index_name,country,latitude,longitude,time_zone
 48400,Al Basrah,Al Basrah,IQ,30.5167,47.8333,Asia/Baghdad
 48404,Khawr Al Zubair,Khawr Al Zubair,IQ,30.1833,47.9,Asia/Baghdad
 48406,Khawr Al Zubair Lng Terminal,Khawr Al Zubair Lng Terminal,IQ,30.1333,47.9167,Asia/Baghdad
-48420,Khorramshahr,Khorramshahr,IR,30.4333,48.1833,Asia/Tehran
-48430,Abadan,Abadan,IR,30.3333,48.2833,Asia/Tehran
-48440,Khosrowabad,Khosrowabad,IR,30.1667,48.4167,Asia/Tehran
-48450,Bandar-E Mahshahr,Bandar-E Mahshahr,IR,30.4667,49.1833,Asia/Tehran
-48460,Bandar Khomeyni,Bandar Khomeyni,IR,30.4333,49.0833,Asia/Tehran
-48464,Barkan Oil-loading Terminal,Barkan Oil-loading Terminal,IR,29.7333,50.1667,Asia/Tehran
-48465,Kharg Island Oil Terminal,Kharg Island Oil Terminal,IR,29.2333,50.3333,Asia/Tehran
-48468,Sirus Oil Terminal,Sirus Oil Terminal,IR,29.0167,49.4833,Asia/Kuwait
-48470,Bushehr,Bushehr,IR,28.9833,50.8333,Asia/Tehran
-48475,Bandar-E Pars Terminal,Bandar-E Pars Terminal,IR,27.5333,52.5333,Asia/Tehran
-48480,Jazireh-Ye Lavan Oil Terminal,Jazireh-Ye Lavan Oil Terminal,IR,26.7833,53.3333,Asia/Tehran
-48495,Bandar-E Shahid Rejaie,Bandar-E Shahid Rejaie,IR,27.1,56.0667,Asia/Tehran
-48520,Bandar Abbas,Bandar Abbas,IR,27.15,56.2,Asia/Tehran
-48530,Jazireh-Ye Hormoz,Jazireh-Ye Hormoz,IR,27.1,56.45,Asia/Tehran
-48533,Bandar Taheri Offshore Terminal,Bandar Taheri Offshore Terminal,IR,27.65,52.35,Asia/Tehran
-48535,Jazireh-Ye Sirri,Jazireh-Ye Sirri,IR,25.9,54.55,Asia/Tehran
-48540,Jask,Jask,IR,25.6333,57.7667,Asia/Tehran
-48550,Chah Bahar,Chah Bahar,IR,25.2667,60.6167,Asia/Tehran
 48590,Gwadar,Gwadar,PK,25.1333,62.3,Asia/Karachi
 48600,Karachi,Karachi,PK,24.7833,66.9833,Asia/Karachi
 48605,Muhamamad Bin Qasim,Muhamamad Bin Qasim,PK,24.7667,67.35,Asia/Karachi
@@ -3545,9 +3506,6 @@ wpi_number,name,index_name,country,latitude,longitude,time_zone
 60233,Dandong,Dandong,CN,39.8167,124.15,Asia/Shanghai
 60240,Lushun,Lushun,CN,38.7833,121.25,Asia/Shanghai
 60250,Dalian,Dalian,CN,38.9167,121.6667,Asia/Shanghai
-60280,Nampo,Nampo,KP,38.7167,125.4,Asia/Pyongyang
-60290,Kyomip'o,Kyomip'o,KP,38.7333,125.6167,Asia/Pyongyang
-60310,Haeju Hang,Haeju Hang,KP,38.0,125.7,Asia/Pyongyang
 60320,Inchon,Inchon,KR,37.4667,126.6167,Asia/Seoul
 60323,Daesan Hang,Daesan Hang,KR,37.0167,126.4,Asia/Seoul
 60325,Pyeongtaek Hang,Pyeongtaek Hang,KR,37.0,126.8,Asia/Seoul
@@ -3562,38 +3520,6 @@ wpi_number,name,index_name,country,latitude,longitude,time_zone
 60430,Mukho,Mukho,KR,37.5667,129.1167,Asia/Seoul
 60431,Tonghae,Tonghae,KR,37.5333,129.15,Asia/Seoul
 60435,Sokch'o Hang,Sokch'o Hang,KR,38.2,128.6,Asia/Seoul
-60440,Wonsan,Wonsan,KP,39.1667,127.45,Asia/Pyongyang
-60450,Hungnam,Hungnam,KP,39.8333,127.6167,Asia/Pyongyang
-60470,Ch'aho,Ch'aho,KP,40.2,128.65,Asia/Pyongyang
-60480,Kimch'aek,Kimch'aek,KP,40.6667,129.2,Asia/Pyongyang
-60500,Ch'ongjin,Ch'ongjin,KP,41.7667,129.8167,Asia/Pyongyang
-60510,Najin,Najin,KP,42.2333,130.3,Asia/Pyongyang
-60520,Senbong,Senbong,KP,42.3333,130.4,Asia/Pyongyang
-60540,Pos'yet,Pos'yet,RU,42.65,130.8,Asia/Vladivostok
-60582,Zarubino,Zarubino,RU,42.6333,131.0833,Asia/Vladivostok
-60610,Vladivostok,Vladivostok,RU,43.1089,131.8883,Asia/Vladivostok
-60670,Sukhodol,Sukhodol,RU,43.2283,132.3183,Asia/Vladivostok
-60720,Bukhta Gaydamak,Bukhta Gaydamak,RU,42.8667,132.6833,Asia/Vladivostok
-60725,Vostochnyy,Vostochnyy,RU,42.75,133.0833,Asia/Vladivostok
-60730,Nakhodka,Nakhodka,RU,42.8,132.8833,Asia/Vladivostok
-60795,Sovetskaya Gavan,Sovetskaya Gavan,RU,48.9736,140.2681,Asia/Vladivostok
-60800,Bukhta Vanino,Bukhta Vanino,RU,49.0833,140.2833,Asia/Vladivostok
-60810,De Kastri,De Kastri,RU,51.4667,140.7833,Asia/Vladivostok
-60820,Nikolayevsk Na Amur,Nikolayevsk Na Amur,RU,53.1333,140.7333,Asia/Vladivostok
-60860,Okha,Okha,RU,53.55,143.0,Asia/Sakhalin
-60870,Vitaz Marine Terminal,Vitaz Marine Terminal,RU,52.7,143.55,Asia/Sakhalin
-60880,Poronaysk,Poronaysk,RU,49.2167,143.1333,Asia/Sakhalin
-60920,Korsakov,Korsakov,RU,46.6167,142.7667,Asia/Sakhalin
-60930,Nevelsk,Nevelsk,RU,46.6667,141.8667,Asia/Sakhalin
-60940,Kholmsk,Kholmsk,RU,47.05,142.05,Asia/Sakhalin
-60980,Uglegorsk,Uglegorsk,RU,49.0833,142.0333,Asia/Sakhalin
-60981,Shakhtersk,Shakhtersk,RU,49.1667,142.0667,Asia/Sakhalin
-60990,Lesogorsk,Lesogorsk,RU,49.45,142.1333,Asia/Sakhalin
-61020,Mys Rogatyy Oktyabrskiy,Mys Rogatyy Oktyabrskiy,RU,50.7333,142.1,Asia/Sakhalin
-61040,Aleksandrovsk -Sakhalinskiy,Aleksandrovsk -Sakhalinskiy,RU,50.9,142.1333,Asia/Sakhalin
-61045,Lazarev,Lazarev,RU,52.2167,141.5167,Asia/Vladivostok
-61060,Moskal Vo,Moskal Vo,RU,53.5833,142.5,Asia/Sakhalin
-61090,Shakotan,Shakotan,RU,43.8667,146.8333,Asia/Magadan
 61110,Mombetsu Ko,Mombetsu Ko,JP,44.35,143.35,Asia/Tokyo
 61120,Abashiri Ko,Abashiri Ko,JP,44.0167,144.2833,Asia/Tokyo
 61130,Nemuro Ko,Nemuro Ko,JP,43.3333,145.5833,Asia/Tokyo
@@ -3757,28 +3683,6 @@ wpi_number,name,index_name,country,latitude,longitude,time_zone
 62505,Nakagusuku,Nakagusuku,JP,26.2667,127.9167,Asia/Tokyo
 62510,Hirara Ko,Hirara Ko,JP,24.8,125.2833,Asia/Tokyo
 62520,Ishigaki,Ishigaki,JP,24.3333,124.1667,Asia/Tokyo
-62535,Slavyanka,Slavyanka,RU,42.8667,131.3833,Asia/Vladivostok
-62540,Okhotsk Iy Reyd,Okhotsk Iy Reyd,RU,59.3667,143.2,Asia/Vladivostok
-62550,Bukhta Nagayeva (Magadan),Bukhta Nagayeva (Magadan),RU,59.5667,150.7167,Asia/Magadan
-62600,Petropavlovsk,Petropavlovsk,RU,53.05,158.65,Asia/Kamchatka
-62630,Nikol Skoye,Nikol Skoye,RU,55.2,165.9833,Asia/Kamchatka
-62635,Port Beringovsky,Port Beringovsky,RU,63.0631,179.3675,Asia/Anadyr
-62640,Provideniya,Provideniya,RU,64.4211,-173.2275,Asia/Anadyr
-62670,Tiksi,Tiksi,RU,71.6444,128.8906,Asia/Yakutsk
-62680,Pevek,Pevek,RU,69.7167,170.3,Asia/Anadyr
-62695,Port Dikson,Port Dikson,RU,73.5064,80.5061,Asia/Krasnoyarsk
-62720,Dudinka,Dudinka,RU,69.4,86.1667,Asia/Krasnoyarsk
-62730,Igarka,Igarka,RU,67.4583,86.5889,Asia/Krasnoyarsk
-62775,Mezen,Mezen,RU,65.8333,44.1833,Europe/Moscow
-62800,Arkhangels'k,Arkhangels'k,RU,64.5297,40.5217,Europe/Moscow
-62810,Severodvinsk,Severodvinsk,RU,64.5772,39.7731,Europe/Moscow
-62840,Rabocheostrovsk,Rabocheostrovsk,RU,64.9917,34.7953,Europe/Moscow
-62890,Kandalaksha,Kandalaksha,RU,67.1333,32.4167,Europe/Moscow
-62894,Vitino,Vitino,RU,67.0833,32.3167,Europe/Moscow
-62900,Bolshaya Piryu Guba,Bolshaya Piryu Guba,RU,66.6731,34.3614,Europe/Moscow
-62910,Ostrovnoy Gremikha,Ostrovnoy Gremikha,RU,68.0583,39.5256,Europe/Moscow
-62950,Murmansk,Murmansk,RU,68.9833,33.05,Europe/Moscow
-62970,Mys Abram,Mys Abram,RU,68.9833,33.0333,Europe/Moscow
 63070,Ellefsen Harbor,Ellefsen Harbor,AQ,-60.7333,-45.0333,America/Argentina/Ushuaia
 63080,Scotia Bay,Scotia Bay,AQ,-60.75,-44.7167,America/Argentina/Ushuaia
 63090,Admiralty Bay,Admiralty Bay,AQ,-62.0833,-58.4167,America/Argentina/Ushuaia
